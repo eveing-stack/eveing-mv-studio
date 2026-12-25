@@ -1,5 +1,7 @@
 # EVEING MV Studio
 
+[English](README.en.md) | 中文
+
 一个面向 Codex 的 MV 制作 Skill，适合女团、男团、其他艺人组合、酒吧开场片和 DJ / MC 出场片。它支持素材整理、音乐分析、分镜、镜头制作、剪辑包装及验收，也可只执行其中一部分。
 
 它是供 Codex 等支持 Skill 的助手读取的工作流程，不是独立的成片软件。安装不会自动安装 ComfyUI、MiniMax H3、Python 依赖或人脸模型。实际能力取决于可用工具、模型、算力与授权。
@@ -35,4 +37,4 @@
 
 `SKILL.md` 是入口；`references/` 是制作指南；`scripts/` 是辅助脚本；`assets/` 保存工作流模板和第三方许可文件；`agents/` 提供界面信息。
 
-本项目自有内容拟采用 MIT 许可证，发布前需由权利人确认授权；第三方内容遵循各自条款。见 [LICENSE](LICENSE) 和 [第三方说明](THIRD_PARTY.md)。
+本项目自有内容采用 MIT 许可证；第三方内容遵循各自条款。见 [LICENSE](LICENSE) 和 [第三方说明](THIRD_PARTY.md)。

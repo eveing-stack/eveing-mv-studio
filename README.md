@@ -6,7 +6,28 @@
 
 它是供 Codex 等支持 Skill 的助手读取的工作流程，不是独立的成片软件。安装不会自动安装 ComfyUI、MiniMax H3、Python 依赖或人脸模型。实际能力取决于可用工具、模型、算力与授权。
 
-## 安装到 Codex
+## 让 Codex 帮你安装
+
+复制下面这段话，发送给你的 Codex：
+
+```text
+请帮我安装 EVEING MV Studio Skill：
+https://github.com/eveing-stack/eveing-mv-studio
+
+请先查看仓库的 README 和 SKILL.md，确认我的 Codex 技能目录；
+然后把完整的 Skill 安装到该目录下的 eveing-mv-studio 文件夹。
+如果同名目录已存在，请先检查并告诉我，未经我同意不要覆盖。
+安装完成后检查目录和 SKILL.md，并告诉我如何在新会话中调用。
+请不要自动安装额外依赖、下载模型或启动视频生成。
+```
+
+安装完成后，启动新的 Codex 会话，发送例如：
+
+```text
+使用 $eveing-mv-studio，先查看我的素材，帮我规划一支男团或女团 MV 的分镜，暂时不要生成视频。
+```
+
+## 手动安装到 Codex
 
 将本目录完整复制到技能目录，并命名为 `eveing-mv-studio`：
 

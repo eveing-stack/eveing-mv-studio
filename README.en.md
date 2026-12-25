@@ -6,7 +6,30 @@ A Codex skill for planning and producing music videos for girl groups, boy group
 
 This is an instruction package for a skill-compatible assistant, not a standalone video generator. It does not install ComfyUI, MiniMax H3, Python dependencies or face models. Available capabilities depend on your tools, hardware, models and permissions.
 
-## Install for Codex
+## Ask Codex to install
+
+Copy and send this prompt to your Codex:
+
+```text
+Please install the EVEING MV Studio skill from:
+https://github.com/eveing-stack/eveing-mv-studio
+
+First read the repository README and SKILL.md and determine my Codex skills
+folder. Install the complete skill in an eveing-mv-studio folder there.
+If that folder already exists, inspect it and tell me before changing it;
+do not overwrite it without my permission. Verify the installed folder and
+SKILL.md, then explain how to invoke it in a new session. Do not automatically
+install additional dependencies, download models, or start video generation.
+```
+
+After installation, start a new Codex session and try:
+
+```text
+Use $eveing-mv-studio to review my materials and storyboard a group music
+video. Do not generate video yet.
+```
+
+## Manual installation
 
 Copy the complete repository folder to the skills directory and name it `eveing-mv-studio`:
 

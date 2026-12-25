@@ -1,0 +1,38 @@
+# EVEING MV Studio
+
+一个面向 Codex 的 MV 制作 Skill，适合女团、男团、其他艺人组合、酒吧开场片和 DJ / MC 出场片。它支持素材整理、音乐分析、分镜、镜头制作、剪辑包装及验收，也可只执行其中一部分。
+
+它是供 Codex 等支持 Skill 的助手读取的工作流程，不是独立的成片软件。安装不会自动安装 ComfyUI、MiniMax H3、Python 依赖或人脸模型。实际能力取决于可用工具、模型、算力与授权。
+
+## 安装到 Codex
+
+将本目录完整复制到技能目录，并命名为 `eveing-mv-studio`：
+
+- Windows：`%USERPROFILE%\.codex\skills\eveing-mv-studio`
+- macOS / Linux：`~/.codex/skills/eveing-mv-studio`
+- 设置了 `CODEX_HOME` 时，使用该目录下的 `skills/eveing-mv-studio`。
+
+安装后启动新的 Codex 会话。在支持的界面输入 `$` 选择 Skill，或直接在请求中写 `$eveing-mv-studio`。匹配任务时 Codex 也可能自动选择。参见 [使用规范](USAGE.md) 和 [OpenAI 技能说明](https://learn.chatgpt.com/docs/build-skills)。
+
+## 快速开始
+
+```text
+使用 $eveing-mv-studio，先检查项目中的成员照片、音乐和参考视频，
+给我制作一份 40 秒的男团开场片分镜，先不要生成视频。
+```
+
+制作成片时请说明素材与输出路径、画幅、时长、工具及预算；如有音乐截段、成员名单或上传限制，也请说明。提供素材本身不自动授权公开发布、额外付费或上传外部服务。
+
+## 环境与限制
+
+基础规划可按实际工具开展。原环境记录的脚本依赖组合为 Python 3.12、NumPy 2.3.5、Pillow 13.0.0、PyAV 19.1.0、opencv-python-headless 5.1.0.95、imageio-ffmpeg 0.8.2；本开源副本尚未完成完整兼容性测试。参考 [建档与分镜](references/directing.md) 配置独立环境。
+
+生成视频需要自行配置兼容的 ComfyUI、MiniMax H3、节点及模型。附带的 JSON 是示例，不保证兼容所有安装，见 [H3 指南](references/h3.md)。自动人脸筛查的 ONNX 模型不随本仓库分发，见 [第三方说明](THIRD_PARTY.md)；不配置时可以人工对照。
+
+文档中的命令主要针对 Windows PowerShell，其他系统需自行适配。人物相似度、音乐授权和现场屏幕播放需要针对实际项目核验。
+
+## 目录
+
+`SKILL.md` 是入口；`references/` 是制作指南；`scripts/` 是辅助脚本；`assets/` 保存工作流模板和第三方许可文件；`agents/` 提供界面信息。
+
+本项目自有内容拟采用 MIT 许可证，发布前需由权利人确认授权；第三方内容遵循各自条款。见 [LICENSE](LICENSE) 和 [第三方说明](THIRD_PARTY.md)。

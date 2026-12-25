@@ -19,7 +19,12 @@ folder. Install the complete skill in an eveing-mv-studio folder there.
 If that folder already exists, inspect it and tell me before changing it;
 do not overwrite it without my permission. Verify the installed folder and
 SKILL.md, then explain how to invoke it in a new session. Do not automatically
-install additional dependencies, download models, or start video generation.
+start video generation. Check the script dependencies and install missing
+ones in an isolated virtual environment. Explain the YuNet and SFace license
+considerations first; if authorization is uncertain, wait for my confirmation.
+Then obtain the models from the official OpenCV Zoo, verify their SHA-256
+hashes and place them in assets/face/. Do not modify an existing ComfyUI or
+another project's Python environment.
 ```
 
 After installation, start a new Codex session and try:
@@ -48,6 +53,21 @@ Do not generate video or upload the assets yet.
 ```
 
 For a finished video, specify source and output paths, duration, aspect ratio, available tools and budget. Include the cast, music segment and upload restrictions when relevant. Supplying assets does not itself authorize public release, additional charges or external uploads.
+
+## Dependencies and model sizes
+
+The following are approximate download sizes in decimal MB; installed disk usage is larger and depends on the platform, versions and caches:
+
+| Item | Example download size |
+|---|---:|
+| Five Python dependency wheels, Windows x64 / Python 3.12 | 136.8 MB |
+| Optional YuNet face detection model | 0.23 MB |
+| Optional SFace face recognition model | 38.70 MB |
+| Wheels and both models together | 175.7 MB |
+
+The wheel example uses NumPy 2.3.5, Pillow 13.0.0, PyAV 19.1.0, opencv-python-headless 5.1.0.95 and imageio-ffmpeg 0.8.2. It excludes Python itself, caches, ComfyUI, MiniMax H3 and video generation models. Check actual requirements for the current environment before installing.
+
+See [third-party information](THIRD_PARTY.md) for model sources, hashes and license considerations. SFace authorization, especially commercial use, remains subject to upstream questions; review the terms and decide before use. Manual comparison is available without the models. Screening is not proof of identity or a guarantee of likeness.
 
 ## Requirements and limitations
 
